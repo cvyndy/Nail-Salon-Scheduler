@@ -11,7 +11,6 @@ Replace any of them by saving your own photo with the same file name.
 | pricing.jpg | Pricing sidebar | 1607779097040-26e80aa78e66 |
 | about-salon.jpg | About, wide photo | 1560066984-138dadb4c035 |
 | about-owner.jpg | About, tall photo | 1570172619644-dfd03ed5d881 |
-| team-1.jpg … team-4.jpg | About, team grid | 1494790108377, 1534528741775, 1588359348347, 1544005313 |
 
 Source URL for any id: https://images.unsplash.com/photo-<id>
 | pedicure.jpg | Home, pedicure section (large) | 1519415510236-718bdfcd89c8 |

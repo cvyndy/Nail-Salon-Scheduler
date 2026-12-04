@@ -1,17 +1,10 @@
 import type { Metadata } from "next";
 import ImageSlot from "../components/ImageSlot";
 import Reveal from "../components/Reveal";
+import Floral from "../components/Floral";
 import { serviceCount } from "../lib/salon";
 
 export const metadata: Metadata = { title: "About · Blissful Nails & Spa" };
-
-// TODO: replace with your real team
-const team = [
-  { name: "Owner Name", role: "Founder, lead technician" },
-  { name: "Team Member", role: "Nail artist" },
-  { name: "Team Member", role: "Pedicures" },
-  { name: "Team Member", role: "Front desk" },
-];
 
 const facts = [
   [String(serviceCount), "Services on the menu"],
@@ -23,7 +16,8 @@ const facts = [
 export default function AboutPage() {
   return (
     <>
-      <div className="wrap pt-[clamp(2rem,5vw,4.5rem)]">
+      <div className="wrap relative pt-[clamp(2rem,5vw,4.5rem)]">
+        <Floral className="absolute right-[clamp(1rem,4vw,3rem)] top-2 hidden w-[clamp(5rem,9vw,8rem)] -scale-x-100 sm:block" />
         <Reveal>
           <h1 className="text-[clamp(3rem,9vw,8rem)] font-semibold leading-[0.9] tracking-[-0.05em]">
             About<span className="text-rose">.</span>
@@ -87,29 +81,6 @@ export default function AboutPage() {
         </dl>
       </section>
 
-      {/* Team */}
-      <section className="wrap mt-section">
-        <Reveal>
-          <h2 className="text-[clamp(2rem,3.5vw,3rem)] font-semibold tracking-tight">Team</h2>
-        </Reveal>
-        <div className="mt-8 grid grid-cols-2 gap-x-2 gap-y-10 sm:gap-x-3 lg:grid-cols-4">
-          {team.map((m, i) => (
-            <Reveal key={i} delay={i * 100}>
-              {/* Photos: public/images/team-1.jpg … team-4.jpg */}
-              <ImageSlot
-                src={`/images/team-${i + 1}.jpg`}
-                alt={`${m.name} portrait`}
-                label="Portrait — 4:5"
-                aspect="aspect-[4/5]"
-                tone={i % 2 ? "petal" : "blush"}
-                sizes="(max-width: 1024px) 50vw, 25vw"
-              />
-              <p className="mt-3 font-medium">{m.name}</p>
-              <p className="text-sm text-muted">{m.role}</p>
-            </Reveal>
-          ))}
-        </div>
-      </section>
     </>
   );
 }

@@ -1,7 +1,7 @@
 import Link from "next/link";
 import ImageSlot from "./components/ImageSlot";
 import Reveal from "./components/Reveal";
-import Floral from "./components/Floral";
+import Floral, { FloralDivider, Petals } from "./components/Floral";
 import PedicureSection from "./components/PedicureSection";
 
 const services = [
@@ -24,7 +24,8 @@ export default function Home() {
     <>
       {/* Hero */}
       {/* Split layout: text left, photo fills the right side at full screen height */}
-      <section className="wrap grid gap-6 pt-4 lg:min-h-[min(calc(100svh-4rem),54rem)] lg:grid-cols-2 lg:gap-10 lg:pb-4">
+      <section className="wrap relative grid gap-6 pt-4 lg:min-h-[min(calc(100svh-4rem),54rem)] lg:grid-cols-2 lg:gap-10 lg:pb-4">
+        <Petals />
         <div className="flex flex-col justify-center gap-[clamp(2.5rem,5vw,4rem)] py-[clamp(1.5rem,4vw,3rem)]">
           <div>
             <h1 className="text-[clamp(3rem,6.5vw,7.5rem)] font-semibold leading-[0.88] tracking-[-0.05em]">
@@ -181,10 +182,11 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Pedicures + brands */}
+      {/* Pedicures */}
       <PedicureSection />
 
       {/* Gallery */}
+      <FloralDivider className="mt-section w-[min(32rem,85%)]" />
       <section className="wrap mt-section">
         <Reveal className="flex items-baseline justify-between">
           <h2 className="text-[clamp(2rem,3.5vw,3rem)] font-semibold tracking-tight">Recent work</h2>

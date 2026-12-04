@@ -6,6 +6,7 @@ import { useEffect, useState } from "react";
 
 const links = [
   { href: "/", label: "Home" },
+  { href: "/pedicures", label: "Pedicures" },
   { href: "/pricing", label: "Pricing" },
   { href: "/about", label: "About" },
 ];
@@ -36,6 +37,7 @@ export default function Navbar() {
           className="text-base font-semibold tracking-tight"
         >
           Blissful <span className="font-normal text-muted">Nails &amp; Spa</span>
+          <span aria-hidden className="ml-1 text-rose">✿</span>
         </Link>
 
         <button

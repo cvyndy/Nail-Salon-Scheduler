@@ -1,9 +1,11 @@
 import Link from "next/link";
 import { salon } from "../lib/salon";
+import { FloralDivider } from "./Floral";
 
 export default function Footer() {
   return (
     <footer className="mt-section bg-wine text-paper">
+      <FloralDivider tone="light" className="w-[min(28rem,80%)] pt-10" />
       <div className="wrap grid gap-10 pt-14 pb-10 text-sm sm:grid-cols-2 lg:grid-cols-4">
         <div>
           <p className="font-mono text-xs uppercase text-rose-soft">Address</p>
@@ -36,6 +38,7 @@ export default function Footer() {
           <p className="font-mono text-xs uppercase text-rose-soft">Pages</p>
           <ul className="mt-3 space-y-1">
             <li><Link href="/" className="hover:text-rose-soft">Home</Link></li>
+            <li><Link href="/pedicures" className="hover:text-rose-soft">Pedicures</Link></li>
             <li><Link href="/pricing" className="hover:text-rose-soft">Pricing</Link></li>
             <li><Link href="/about" className="hover:text-rose-soft">About</Link></li>
           </ul>

@@ -13,6 +13,8 @@ type ImageSlotProps = {
   className?: string;
   priority?: boolean;
   sizes?: string;
+  /** "contain" shows the whole image (good for product shots) instead of cropping it. */
+  fit?: "cover" | "contain";
 };
 
 /**
@@ -28,6 +30,7 @@ export default function ImageSlot({
   className = "",
   priority = false,
   sizes = "(max-width: 768px) 100vw, 50vw",
+  fit = "cover",
 }: ImageSlotProps) {
   return (
     <div
@@ -40,7 +43,7 @@ export default function ImageSlot({
           fill
           priority={priority}
           sizes={sizes}
-          className="object-cover transition-transform duration-[1.2s] ease-out group-hover:scale-[1.04]"
+          className={`${fit === "contain" ? "object-contain p-[6%]" : "object-cover"} transition-transform duration-[1.2s] ease-out group-hover:scale-[1.04]`}
         />
       ) : (
         <span className="absolute bottom-3 left-3 font-mono text-[11px] uppercase tracking-wide text-ink/45">

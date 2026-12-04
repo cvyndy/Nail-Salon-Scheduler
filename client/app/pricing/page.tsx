@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import ImageSlot from "../components/ImageSlot";
 import Reveal from "../components/Reveal";
+import Floral, { FloralDivider } from "../components/Floral";
 import { menu as salonMenu, salon, type MenuItem } from "../lib/salon";
 
 export const metadata: Metadata = { title: "Pricing · Blissful Nails & Spa" };
@@ -41,12 +42,17 @@ export default async function PricingPage() {
   const menu = await getMenu();
 
   return (
-    <div className="wrap pt-[clamp(2rem,5vw,4.5rem)]">
+    <div className="wrap relative pt-[clamp(2rem,5vw,4.5rem)]">
+      <Floral className="absolute right-[clamp(1rem,4vw,3rem)] top-2 hidden w-[clamp(5rem,9vw,8rem)] rotate-6 sm:block" />
       <Reveal as="span" className="block">
         <h1 className="text-[clamp(3rem,9vw,8rem)] font-semibold leading-[0.9] tracking-[-0.05em]">
           Pricing<span className="text-rose">.</span>
         </h1>
       </Reveal>
+
+      <div className="mt-8 w-[min(26rem,80%)]">
+        <FloralDivider />
+      </div>
 
       <div className="mt-[clamp(2rem,5vw,4rem)] grid gap-12 lg:grid-cols-12">
         <aside className="lg:col-span-4 xl:col-span-3">
