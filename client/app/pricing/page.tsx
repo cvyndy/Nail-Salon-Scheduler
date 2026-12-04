@@ -58,8 +58,8 @@ export default async function PricingPage() {
         <aside className="lg:col-span-4 xl:col-span-3">
           <Reveal dir="left" className="lg:sticky lg:top-24">
             <p className="max-w-sm text-muted">
-              Prices are listed for cash and card. Prices marked &ldquo;&amp; up&rdquo;
-              depend on length, shape and design. We&apos;ll confirm the price before we start.
+              Prices are listed for cash and card. Some prices may vary with length, shape and
+              design. We&apos;ll confirm the price before we start.
             </p>
 
             {/* Jump links to each category */}

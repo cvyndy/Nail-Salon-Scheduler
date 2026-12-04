@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
+import { salon } from "../lib/salon";
 
 const links = [
   { href: "/", label: "Home" },
@@ -74,14 +75,23 @@ export default function Navbar() {
             );
           })}
           <li>
-            <Link
-              href="/pricing"
+            {/* Book = call the salon (opens the phone dialer on mobile) */}
+            <a
+              href={salon.phoneHref}
               onClick={() => setOpen(false)}
+              aria-label={`Book by phone: ${salon.phone}`}
               className="group my-3 inline-flex items-center gap-2 bg-wine px-4 py-2 text-sm text-paper transition-colors hover:bg-rose md:my-0"
             >
+              <svg viewBox="0 0 24 24" className="h-3.5 w-3.5" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden>
+                <path
+                  d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                />
+              </svg>
               Book
-              <span className="transition-transform group-hover:translate-x-0.5" aria-hidden>→</span>
-            </Link>
+              <span className="hidden text-paper/70 lg:inline">· {salon.phone}</span>
+            </a>
           </li>
         </ul>
       </nav>

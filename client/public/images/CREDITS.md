@@ -15,3 +15,8 @@ Replace any of them by saving your own photo with the same file name.
 Source URL for any id: https://images.unsplash.com/photo-<id>
 | pedicure.jpg | Home, pedicure section (large) | 1519415510236-718bdfcd89c8 |
 | pedicure-2.jpg | Home, pedicure section (small) | 1540555700478-4be289fbecef |
+| pedi-classic.jpg | Pedicures page, Classic | From the salon's pedicure menu PDF |
+| pedi-luxury.jpg | Pedicures page, Luxury Spa | 1600334089648-b0d9d3028eb2 |
+| pedi-deluxe.jpg | Pedicures page, Deluxe Spa | 1531299204812-e6d44d9a185c |
+| pedi-volcano.jpg | Pedicures page, Volcano Spa | 1519415510236-718bdfcd89c8 |
+| pedi-bomb.jpg | Pedicures page, Paradise Bomb | 1596178060671-7a80dc8059ea |
