@@ -1,0 +1,18 @@
+# Placeholder photos
+
+Temporary stock photos from Unsplash (free to use under the Unsplash License).
+Replace any of them by saving your own photo with the same file name.
+
+| File | Used on | Source |
+|---|---|---|
+| hero.jpg | Home, top banner | 1632345031435-8727f6897d53 |
+| service.jpg | Home, services section | 1604902396830-aca29e19b067 |
+| gallery-1.jpg … gallery-5.jpg | Home, "Recent work" grid | 1610992015732, 1519014816548, 1604654894610, 1571290274554, 1600334129128 |
+| pricing.jpg | Pricing sidebar | 1607779097040-26e80aa78e66 |
+| about-salon.jpg | About, wide photo | 1560066984-138dadb4c035 |
+| about-owner.jpg | About, tall photo | 1570172619644-dfd03ed5d881 |
+| team-1.jpg … team-4.jpg | About, team grid | 1494790108377, 1534528741775, 1588359348347, 1544005313 |
+
+Source URL for any id: https://images.unsplash.com/photo-<id>
+| pedicure.jpg | Home, pedicure section (large) | 1519415510236-718bdfcd89c8 |
+| pedicure-2.jpg | Home, pedicure section (small) | 1540555700478-4be289fbecef |
