@@ -11,12 +11,14 @@ import { useEffect, useRef, type CSSProperties } from "react";
  *  <Petals />         soft petals drifting down behind a section
  */
 
-type Tone = "rose" | "light";
+type Tone = "rose" | "light" | "white";
 
 const palette = (tone: Tone) =>
-  tone === "light"
-    ? { stroke: "var(--rose-soft)", leaf: "rgb(242 169 183 / 0.18)", petal: "rgb(242 169 183 / 0.55)", core: "var(--rose-soft)" }
-    : { stroke: "var(--rose)", leaf: "var(--blush)", petal: "var(--rose-soft)", core: "var(--rose)" };
+  tone === "white"
+    ? { stroke: "#fff", leaf: "transparent", petal: "rgb(255 255 255 / 0.12)", core: "#fff" }
+    : tone === "light"
+      ? { stroke: "var(--rose-soft)", leaf: "rgb(243 193 185 / 0.16)", petal: "rgb(243 193 185 / 0.5)", core: "var(--rose-soft)" }
+      : { stroke: "var(--rose)", leaf: "var(--blush)", petal: "var(--rose-soft)", core: "var(--rose)" };
 
 /** Adds `.in` once the element is on screen, which un-pauses its animations. */
 function useInView<T extends HTMLElement>() {

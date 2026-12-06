@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
@@ -35,10 +36,19 @@ export default function Navbar() {
         <Link
           href="/"
           onClick={() => setOpen(false)}
-          className="text-base font-semibold tracking-tight"
+          className="group flex items-center gap-2.5 text-base font-semibold tracking-tight"
         >
-          Blissful <span className="font-normal text-muted">Nails &amp; Spa</span>
-          <span aria-hidden className="ml-1 text-rose">✿</span>
+          <Image
+            src="/images/logo.png"
+            alt=""
+            width={40}
+            height={40}
+            priority
+            className="h-10 w-10 transition-transform duration-500 group-hover:rotate-[-8deg]"
+          />
+          <span>
+            Blissful <span className="font-normal text-muted">Nails &amp; Spa</span>
+          </span>
         </Link>
 
         <button

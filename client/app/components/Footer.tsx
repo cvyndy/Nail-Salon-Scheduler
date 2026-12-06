@@ -1,12 +1,21 @@
+import Image from "next/image";
 import Link from "next/link";
 import { salon } from "../lib/salon";
-import { FloralDivider } from "./Floral";
 
 export default function Footer() {
   return (
     <footer className="mt-section bg-wine text-paper">
-      <FloralDivider tone="light" className="w-[min(28rem,80%)] pt-10" />
-      <div className="wrap grid gap-10 pt-14 pb-10 text-sm sm:grid-cols-2 lg:grid-cols-4">
+      {/* Logo, framed by a thin white ring like the logo's own edge */}
+      <div className="flex flex-col items-center pt-14 text-center">
+        <div className="rounded-full p-1.5 ring-1 ring-paper/30">
+          <Image src="/images/logo.png" alt="Blissful Nails & Spa logo" width={112} height={112} className="h-28 w-28" />
+        </div>
+        <p className="mt-4 font-mono text-[11px] uppercase tracking-[0.35em] text-paper/70">
+          {salon.plaza} · Cherry Hill
+        </p>
+      </div>
+
+      <div className="wrap grid gap-10 pt-12 pb-10 text-sm sm:grid-cols-2 lg:grid-cols-4">
         <div>
           <p className="font-mono text-xs uppercase text-rose-soft">Address</p>
           <a href={salon.mapsHref} target="_blank" rel="noopener noreferrer" className="group mt-3 block">
@@ -44,7 +53,8 @@ export default function Footer() {
           </ul>
         </div>
       </div>
-      <div className="wrap flex justify-between border-t border-paper/10 py-5 font-mono text-xs text-paper/60">
+
+      <div className="wrap flex justify-between border-t border-paper/15 py-5 font-mono text-xs text-paper/60">
         <span>© {new Date().getFullYear()} {salon.name}</span>
         <span>Cherry Hill, NJ</span>
       </div>

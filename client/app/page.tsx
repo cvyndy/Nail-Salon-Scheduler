@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import ImageSlot from "./components/ImageSlot";
 import Reveal from "./components/Reveal";
@@ -113,16 +114,24 @@ export default function Home() {
           </div>
 
           {/* Rotating badge where the photos meet */}
-          <div className="absolute left-1/2 top-[58%] z-10 hidden h-28 w-28 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-paper shadow-lg shadow-wine/10 sm:flex lg:left-[60%] lg:top-[66%] lg:h-32 lg:w-32">
+          <div className="absolute left-1/2 top-[58%] z-10 hidden h-36 w-36 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-paper shadow-lg shadow-wine/15 sm:flex lg:left-[60%] lg:top-[66%] lg:h-40 lg:w-40">
             <svg viewBox="0 0 100 100" className="spin-slow absolute inset-0 h-full w-full">
               <defs>
-                <path id="badge-circle" d="M50 50 m-37 0 a37 37 0 1 1 74 0 a37 37 0 1 1 -74 0" />
+                <path id="badge-circle" d="M50 50 m-43 0 a43 43 0 1 1 86 0 a43 43 0 1 1 -86 0" />
               </defs>
-              <text className="fill-wine font-mono text-[8px] uppercase">
-                <textPath href="#badge-circle" textLength="226" lengthAdjust="spacing">Blissful Nails & Spa • Cherry Hill, NJ •</textPath>
+              <text className="fill-wine font-mono text-[7px] uppercase">
+                <textPath href="#badge-circle" textLength="268" lengthAdjust="spacing">
+                  Cherry Hill, NJ • Walk-ins welcome • Open 7 days •
+                </textPath>
               </text>
             </svg>
-            <span className="text-2xl text-rose" aria-hidden>✿</span>
+            <Image
+              src="/images/logo.png"
+              alt="Blissful Nails & Spa logo"
+              width={96}
+              height={96}
+              className="h-[68%] w-[68%]"
+            />
           </div>
 
           {/* Flowers spilling out of the collage */}
@@ -138,8 +147,8 @@ export default function Home() {
       </section>
 
       {/* Services — dark wine band for contrast */}
-      <section className="mt-section bg-wine py-section text-paper">
-        <div className="wrap grid gap-10 lg:grid-cols-12">
+      <section className="relative mt-section overflow-hidden bg-wine py-section text-paper">
+        <div className="wrap relative grid gap-10 lg:grid-cols-12">
           {/* Photo stretches to match the height of the list beside it */}
           <Reveal dir="left" className="flex flex-col lg:col-span-4">
             <h2 className="text-[clamp(2rem,3.5vw,3rem)] font-semibold tracking-tight">Services</h2>

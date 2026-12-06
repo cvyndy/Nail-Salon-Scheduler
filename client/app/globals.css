@@ -2,15 +2,16 @@
 
 /* Palette — change these to restyle the whole site */
 :root {
-  --paper: #f8f1ef; /* page background */
-  --ink: #151112; /* text */
-  --muted: #6d6164; /* secondary text */
-  --line: #e3d4d1; /* hairlines */
-  --blush: #edd3d0; /* image placeholders */
-  --rose: #c23f5b; /* main accent */
-  --rose-soft: #f2a9b7; /* rose for use on dark backgrounds */
-  --wine: #4a1828; /* deep wine-rose: dark bands, buttons, footer */
-  --petal: #ddb3b6; /* dusty rose: secondary placeholder tone */
+  /* Palette drawn from the Blissful logo: brick-rose red with white line art */
+  --paper: #faf4f1; /* page background, warm off-white */
+  --ink: #1c1414; /* text */
+  --muted: #6f6262; /* secondary text */
+  --line: #e8d8d3; /* hairlines */
+  --blush: #f2dcd6; /* soft pink surfaces, image placeholders */
+  --rose: #b04446; /* accent: highlighted words, prices, small marks */
+  --rose-soft: #f3c1b9; /* accent for use on the red background */
+  --wine: #943839; /* the logo red: bands, buttons, footer */
+  --petal: #e3bab2; /* dusty rose: secondary placeholder tone */
   --card: #fffbfa; /* raised card surface */
 }
 
