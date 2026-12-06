@@ -51,7 +51,7 @@ export default function AboutPage() {
           </Reveal>
           <Reveal dir="right" className="space-y-5 text-[clamp(1rem,1.5vw,1.2rem)] leading-relaxed lg:col-span-7">
             <p>
-              We established Blissful Nails & Spa in 2017 hoping to 
+              Founded in 2017 by owner Kim Nguyen, Blissful Nails & Spa was created to give every guest a calm, welcoming place to unwind and leave feeling their best. Kim brings an artist's eye to every set, with a special love for mesmerizing cat-eye finishes, high-shine chrome, and elegant minimalist designs that let natural beauty shine.
             </p>
             <p>
               A second paragraph can cover how you work today: the services you&apos;re known
