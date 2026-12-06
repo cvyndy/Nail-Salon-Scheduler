@@ -9,7 +9,7 @@ export const metadata: Metadata = { title: "About · Blissful Nails & Spa" };
 const facts = [
   [String(serviceCount), "Services on the menu"],
   ["7", "Days a week"],
-  ["$7", "Services start at"],
+  ["$3", "Services start at"],
   ["Walk-ins", "Always welcome"],
 ];
 
@@ -51,9 +51,7 @@ export default function AboutPage() {
           </Reveal>
           <Reveal dir="right" className="space-y-5 text-[clamp(1rem,1.5vw,1.2rem)] leading-relaxed lg:col-span-7">
             <p>
-              Write your salon&apos;s story here: how it started, who started it, and why.
-              Keep it short and specific. A real detail (the first chair you bought, the street
-              you opened on) does more than any adjective.
+              We established Blissful Nails & Spa in 2017 hoping to 
             </p>
             <p>
               A second paragraph can cover how you work today: the services you&apos;re known

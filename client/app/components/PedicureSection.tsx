@@ -98,7 +98,6 @@ export default function PedicureSection() {
                       <span className="font-medium">{p.name}</span>
                       <span className="ml-3 hidden text-sm text-muted sm:inline">{p.tagline}</span>
                     </span>
-                    <span className="shrink-0 font-mono text-wine group-hover:text-rose">{p.price}</span>
                   </Link>
                 </li>
               ))}

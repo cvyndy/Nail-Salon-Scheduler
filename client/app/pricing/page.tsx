@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import ImageSlot from "../components/ImageSlot";
 import Reveal from "../components/Reveal";
 import Floral, { FloralDivider } from "../components/Floral";
+import { ROW, anchor } from "../lib/menuRow";
 import { menu as salonMenu, salon, type MenuItem } from "../lib/salon";
 
 export const metadata: Metadata = { title: "Pricing · Blissful Nails & Spa" };
@@ -13,8 +14,6 @@ type ApiService = { service_id?: string; service_name: string; price: number | s
 
 const API_URL = process.env.API_URL ?? "http://127.0.0.1:5000";
 
-/** Shared 3-column grid for every price row: service name | cash | card */
-const ROW = "grid grid-cols-[1fr_minmax(4.5rem,auto)_minmax(4.5rem,auto)] gap-x-4 sm:gap-x-6";
 
 /**
  * Uses the menu in lib/salon.ts. If the Flask `services` table has rows, those are
@@ -67,7 +66,7 @@ export default async function PricingPage() {
               {Object.keys(menu).map((c) => (
                 <a
                   key={c}
-                  href={`#${c.toLowerCase().replace(/[^a-z]+/g, "-")}`}
+                  href={`#${anchor(c)}`}
                   className="border border-ink/15 px-3 py-1.5 transition-colors hover:border-rose hover:text-rose"
                 >
                   {c}
@@ -104,7 +103,7 @@ export default async function PricingPage() {
               delay={(i % 2) * 80}
               className="scroll-mt-24"
             >
-              <div id={category.toLowerCase().replace(/[^a-z]+/g, "-")} className="scroll-mt-24" />
+              <div id={anchor(category)} className="scroll-mt-24" />
               {/* Header row: category name + Cash / Card column labels */}
               <div className={`${ROW} items-end border-b-2 border-wine pb-3`}>
                 <div className="flex items-baseline gap-4">

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Fragment } from "react";
 import ImageSlot from "../components/ImageSlot";
 import Reveal from "../components/Reveal";
+import ScentCarousel from "../components/ScentCarousel";
 import Floral, { FloralDivider, Petals } from "../components/Floral";
 import { pedicureExtras, pedicures, salon } from "../lib/salon";
 
@@ -83,27 +84,28 @@ export default function PedicuresPage() {
                 id={p.slug}
                 className="grid scroll-mt-24 items-center gap-[clamp(2.5rem,6vw,6rem)] lg:grid-cols-2"
               >
-                {/* Arch photo with a price seal and a sprig */}
+                {/* Arch frame: a rotating banner of its scents, or a single photo if it has none */}
                 <Reveal dir="up" className={`relative mx-auto w-full max-w-md ${flip ? "lg:order-2" : ""}`}>
                   <div className="rounded-t-full bg-blush/50 p-3">
-                    <ImageSlot
-                      src={p.image}
-                      alt={p.name}
-                      aspect="aspect-[4/5]"
-                      fit={p.imageFit}
-                      className={`rounded-t-full ${p.imageFit === "contain" ? "bg-paper!" : ""}`}
-                      sizes="(max-width: 1024px) 90vw, 30rem"
-                    />
-                  </div>
-                  <div
-                    className={`absolute top-[18%] flex h-[clamp(5.5rem,9vw,7rem)] w-[clamp(5.5rem,9vw,7rem)] flex-col items-center justify-center rounded-full bg-rose text-paper shadow-xl shadow-rose/25 ${
-                      flip ? "-left-3 sm:-left-8" : "-right-3 sm:-right-8"
-                    }`}
-                  >
-                    <span className="text-[clamp(1.4rem,2.4vw,1.9rem)] font-semibold leading-none tracking-tight">
-                      {p.price}
-                    </span>
-                    <span className="mt-1 font-mono text-[9px] uppercase tracking-[0.2em] text-paper/75">cash</span>
+                    {p.scents ? (
+                      <ScentCarousel
+                        slides={p.scents.map((s, n) => ({
+                          name: s.name,
+                          // Pictures: public/images/scents/<slug>-<number>.jpg, in scent order
+                          src: `/images/scents/${p.slug}-${n + 1}.jpg`,
+                        }))}
+                        fit={p.scentFit}
+                        className="aspect-[4/5] rounded-t-full"
+                      />
+                    ) : (
+                      <ImageSlot
+                        src={p.image}
+                        alt={p.name}
+                        aspect="aspect-[4/5]"
+                        className="rounded-t-full"
+                        sizes="(max-width: 1024px) 90vw, 30rem"
+                      />
+                    )}
                   </div>
                   <Floral
                     delay={0.3}
@@ -181,7 +183,7 @@ export default function PedicuresPage() {
                   <div className="flex items-baseline gap-3">
                     <span className="text-[clamp(1.05rem,1.5vw,1.25rem)]">{x.name}</span>
                     <span aria-hidden className="flex-1 border-b border-dotted border-rose/40" />
-                    <span className="font-mono text-wine">{x.price}</span>
+                    <span className="font-mono text-wine">{x.cash}</span>
                   </div>
                   {x.text && <p className="mt-1 text-sm text-muted">{x.text}</p>}
                 </li>

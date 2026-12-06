@@ -6,10 +6,10 @@ import Floral, { FloralDivider, Petals } from "./components/Floral";
 import PedicureSection from "./components/PedicureSection";
 
 const services = [
-  { name: "Mani & Pedi", detail: "Manicures, gel, pedicures, spa pedicures", from: 18 },
-  { name: "Acrylic Nails", detail: "Full sets, refills, gel color", from: 30 },
+  { name: "Mani & Pedi", detail: "Manicures, gel, pedicures, spa pedicures", from: 20 },
+  { name: "Acrylic Nails", detail: "Full sets and refills with gel color", from: 40 },
   { name: "Dip Powder", detail: "Colors, French, ombre", from: 39 },
-  { name: "UV Gel Nails", detail: "Builder gel, pink & white, poly-gel", from: 48 },
+  { name: "UV Gel Nails", detail: "Gel full sets and refills", from: 50 },
   { name: "Waxing", detail: "Brows and face to full body", from: 7 },
 ];
 
